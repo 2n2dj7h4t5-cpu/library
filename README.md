@@ -1,3 +1,3 @@
-# Oil Book Static Library (Demo)
+# Offline Reader Static Library
 
-用于验证 Oil Book 离线读听 App 的 GitHub 静态书源三级按需下载（书单封面 -> 单篇图文 -> 单篇音频）与纯文阅读。
+通用离线读听阅读器的公开示范静态书源（GitHub Pages 托管），包含使用指南与公版经典纯文本书籍。
